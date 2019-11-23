@@ -1,3 +1,8 @@
+1. fix ordered by id depreciation warning
+1. abstract relation types
+1. abstract concerns
+1. more complete testing
+
 #
 1. Bug: game search makes 500
 
