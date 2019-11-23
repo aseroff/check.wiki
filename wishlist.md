@@ -1,4 +1,5 @@
 1. fix ordered by id depreciation warning
+1. replace carrierwave with ActiveStorage
 1. abstract relation types
 1. abstract concerns
 1. more complete testing
